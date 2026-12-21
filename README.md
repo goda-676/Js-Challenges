@@ -13,7 +13,7 @@ Solutions for the 20 JavaScript challenges (variables, conditions, switch, and l
 ## How to run
 
 1. Open the project in VS Code and start it with **Live Server** (or open `index.html` in a browser).
-2. Open the browser console 
+2. Open the browser console.
 3. In `js/index.js`, uncomment one question at a time (`Ctrl + /`) and save.
 4. The output appears in the console.
 
